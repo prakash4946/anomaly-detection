@@ -1,0 +1,30 @@
+{
+  "data": "synthetic transactions with injected anomalies (seed=42)",
+  "features": [
+    "log_amount",
+    "hour_sin",
+    "hour_cos",
+    "merchant_risk",
+    "txns_last_hour",
+    "distance_from_home_km"
+  ],
+  "n_total": 10000,
+  "anomaly_prevalence": 0.05,
+  "n_train": 6000,
+  "n_validation": 2000,
+  "n_test": 2000,
+  "model": "isolation forest from scratch, 200 trees, subsample 256",
+  "threshold_from_validation": 0.546,
+  "test_precision": 0.8879,
+  "test_recall": 0.95,
+  "test_f1": 0.9179,
+  "test_roc_auc": 0.999,
+  "confusion": {
+    "tp": 95,
+    "fp": 12,
+    "fn": 5,
+    "tn": 1888
+  },
+  "mean_score_anomalies": 0.6077,
+  "mean_score_normal": 0.4287
+}
